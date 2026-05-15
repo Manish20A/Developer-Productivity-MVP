@@ -1,42 +1,16 @@
-# 🚀 Developer Productivity MVP
+# React + Vite
 
-An actionable developer productivity dashboard that translates raw engineering metrics (PRs, Jira, CI/CD) into meaningful insights and next steps. 
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Built as part of the **Intern Assignment - Developer Productivity MVP**.
+Currently, two official plugins are available:
 
-## 🌟 Key Features
-- **Dual Perspective:** Specialized views for both Individual Contributors (IC) and Managers.
-- **Actionable Insights:** Uses a reasoning layer to interpret metrics (Lead Time, Cycle Time, etc.) and suggest concrete improvements.
-- **Modern UI:** Responsive, high-performance interface with glassmorphism design.
-- **Lightweight Architecture:** Built with React + Vite using a structured JSON data store for rapid iteration and performance.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 📊 Metrics Tracked
-- **Lead Time for Changes:** PR opened to production deployment.
-- **Cycle Time:** Jira issue In-Progress to Done.
-- **Bug Rate:** Escaped production bugs relative to completed work.
-- **Deployment Frequency:** Successful production releases.
-- **PR Throughput:** Total merged pull requests.
+## React Compiler
 
-## 🛠️ Tech Stack
-- **Frontend:** React.js, Vite
-- **Styling:** Vanilla CSS (Custom Design System)
-- **Icons:** Lucide React
-- **Data Handling:** Custom JSON-based processing engine
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## 🚀 Local Setup
-1. Clone the repository.
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Run the development server:
-   ```bash
-   npm run dev
-   ```
+## Expanding the ESLint configuration
 
-## 🧠 AI Usage Statement
-This project was developed using AI as a collaborative partner. AI was used for:
-- Data schema analysis and JSON generation.
-- Frontend scaffolding and CSS design tokens.
-- Metric calculation verification against the provided workbook.
-All architectural decisions and final logic were reviewed and validated by the author.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
