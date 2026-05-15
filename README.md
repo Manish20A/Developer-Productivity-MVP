@@ -3,8 +3,9 @@
 This project is an Interactive IC and Manager Dashboard designed to help engineering teams understand their delivery health. It translates raw developer metrics into actionable AI-driven stories and clear next steps.
 
 ## 🚀 Live Demo
-**Vercel Deployment:** [https://developer-productivity-mvp.vercel.app](https://developer-productivity-mvp.vercel.app) *(Note: Depending on your Vercel setup, you may need to update this URL after deploying).*
-
+**Vercel Deployment:** 
+[https://developer-productivity-mvp-ecru.vercel.app/](https://developer-productivity-mvp-ecru.vercel.app/) 
+[https://developer-productivity-mvp.vercel.app](https://developer-productivity-mvp.vercel.app) 
 ## 🌟 Features
 *   **Dual Views:** Switch seamlessly between an Individual Contributor (IC) deep-dive and a high-level Manager Organization Summary.
 *   **Core Metrics Tracked:** 
